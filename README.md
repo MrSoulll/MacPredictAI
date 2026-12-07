@@ -1,5 +1,4 @@
 # MacPredictAI
-# MacPredictAI
 
 ### AI-Powered Machine Failure Prediction & Risk Analysis
 
